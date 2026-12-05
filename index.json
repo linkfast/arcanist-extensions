@@ -109,6 +109,13 @@
       ],
       "releases": [
         {
+          "version": "0.1.0-alpha.5",
+          "url": "https://resources.linkfast.io/arcanist-extensions/ultimate-cloud-plus/0.1.0-alpha.5/ultimate-cloud-plus-0.1.0-alpha.5.zip",
+          "sha256": "b63bf7be2d043f7354b9f175665424ed58bffc1032db0fda441b5034d2b9af19",
+          "size": 11460622,
+          "minServerVersion": "0.1.0-alpha.18"
+        },
+        {
           "version": "0.1.0-alpha.3",
           "url": "https://resources.linkfast.io/arcanist-extensions/ultimate-cloud-plus/0.1.0-alpha.3/ultimate-cloud-plus-0.1.0-alpha.3.zip",
           "sha256": "df18bb07a3bd6a9a1d7c5fff43c9462b58414bfba16a4478d834b89f38a67ae9",
