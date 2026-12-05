@@ -149,6 +149,13 @@
       ],
       "releases": [
         {
+          "version": "0.8.1-alpha.1",
+          "url": "https://github.com/gchiappe/arcanist-youtube/releases/download/v0.8.1-alpha.1/arcanist-youtube-0.8.1-alpha.1.zip",
+          "sha256": "7099d5734cc3eb712500ca5cfcaa155da3ff3cdc7f1ddd3ee9a2a2f6dd628b4f",
+          "size": 223557,
+          "minServerVersion": "0.1.0-alpha.11"
+        },
+        {
           "version": "0.8.0-alpha.1",
           "url": "https://github.com/gchiappe/arcanist-youtube/releases/download/v0.8.0-alpha.1/arcanist-youtube-0.8.0-alpha.1.zip",
           "sha256": "4b191d44a6082ca278d0c06961b4ebbeaf70fe66f83915c8ced0b1692b61e66f",
