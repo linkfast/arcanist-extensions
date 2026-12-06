@@ -246,6 +246,13 @@
       ],
       "releases": [
         {
+          "version": "0.1.0-rc.21",
+          "url": "https://resources.linkfast.io/arcanist-players/ultimate-web-player/0.1.0-rc.21/ultimate-web-player-0.1.0-rc.21.zip",
+          "sha256": "2377a4a05cd2f496a0116dfabf25222c2c2c02fd8a5ad4d178e67eb4a9242eb6",
+          "size": 38064049,
+          "minServerVersion": "0.1.0-alpha.10"
+        },
+        {
           "version": "0.1.0-rc.20",
           "url": "https://resources.linkfast.io/arcanist-players/ultimate-web-player/0.1.0-rc.20/ultimate-web-player-0.1.0-rc.20.zip",
           "sha256": "59fd038637d0672a98dc75d09a2ea426cc62736ece66db80ba061e17116ffdef",
